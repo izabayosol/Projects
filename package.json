@@ -1,0 +1,11 @@
+{
+  "name": "sms-practical-exam-2026",
+  "version": "1.0.0",
+  "description": "Stock Management System for StockHub Ltd",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend-project && npm run dev",
+    "dev:frontend": "cd frontend-project && npm start",
+    "install:all": "npm install && cd backend-project && npm install && cd ../frontend-project && npm install"
+  }
+}
